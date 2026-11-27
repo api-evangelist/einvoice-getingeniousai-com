@@ -72,9 +72,9 @@ EInvoice (Ingenious AI) provides a cloud-based service that converts standard PD
 
 Everything profiled for EInvoice (Ingenious AI) is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/einvoice-getingeniousai-com/](https://apis.io/providers/einvoice-getingeniousai-com/)** — or go straight to one of the APIs or properties below.
 
-### APIs (31)
+### APIs (33)
 
-- [EInvoice (Ingenious AI) About API](https://apis.io/apis/einvoice-getingeniousai-com/einvoice-getingeniousai-com-about-api/) — The About API from EInvoice (Ingenious AI) — 1 operation(s) for about.
+- [EInvoice (Ingenious AI) About API](https://apis.io/apis/einvoice-getingeniousai-com/einvoice-getingeniousai-com-main-api/) — The About API from EInvoice (Ingenious AI) — 1 operation(s) for about.
 - [EInvoice (Ingenious AI) Bulk API](https://apis.io/apis/einvoice-getingeniousai-com/einvoice-getingeniousai-com-bulk-api/) — The Bulk API from EInvoice (Ingenious AI) — 1 operation(s) for bulk.
 - [EInvoice (Ingenious AI) Buy API](https://apis.io/apis/einvoice-getingeniousai-com/einvoice-getingeniousai-com-buy-api/) — The Buy API from EInvoice (Ingenious AI) — 1 operation(s) for buy.
 - [EInvoice (Ingenious AI) C0ce97bcb117f87d1277cc2ee3af47ef.txt API](https://apis.io/apis/einvoice-getingeniousai-com/einvoice-getingeniousai-com-c0ce97bcb117f87d1277cc2ee3af47ef-txt-api/) — The C0ce97bcb117f87d1277cc2ee3af47ef.txt API from EInvoice (Ingenious AI) — 1 operation(s) for c0ce97bcb117f87d1277cc2ee3af47ef.txt.
@@ -105,6 +105,8 @@ Everything profiled for EInvoice (Ingenious AI) is published on APIs.io rather t
 - [EInvoice (Ingenious AI) Terms API](https://apis.io/apis/einvoice-getingeniousai-com/einvoice-getingeniousai-com-terms-api/) — The Terms API from EInvoice (Ingenious AI) — 1 operation(s) for terms.
 - [EInvoice (Ingenious AI) Unlock API](https://apis.io/apis/einvoice-getingeniousai-com/einvoice-getingeniousai-com-unlock-api/) — The Unlock API from EInvoice (Ingenious AI) — 1 operation(s) for unlock.
 - [EInvoice (Ingenious AI) Usage API](https://apis.io/apis/einvoice-getingeniousai-com/einvoice-getingeniousai-com-usage-api/) — The Usage API from EInvoice (Ingenious AI) — 1 operation(s) for usage.
+- [EInvoice (Ingenious AI) Clearance API](https://apis.io/apis/einvoice-getingeniousai-com/einvoice-getingeniousai-com-clearance-api/) — The Clearance API from EInvoice (Ingenious AI), for clearance.
+- [EInvoice (Ingenious AI) Login API](https://apis.io/apis/einvoice-getingeniousai-com/einvoice-getingeniousai-com-login-api/) — The Login API from EInvoice (Ingenious AI), for login.
 
 ### Published properties
 
@@ -154,32 +156,32 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 48.7** — developing · rubric 0.27.0 · scored 2026-11-17
+**Kin Score 44.2** — developing · rubric 0.30.0 · scored 2026-11-27
 
 | Facet | Score |
 |---|---|
-| Discoverability | 57.1 |
-| Contract quality | 37.5 |
-| Contract governance | 79.1 |
-| Operational transparency | 10.5 |
-| Developer ergonomics | 33.3 |
-| Access clarity | 73.2 |
+| Discoverability | 75.0 |
+| Contract quality | 44.4 |
+| Contract governance | 22.0 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 39.8 |
+| Access clarity | 61.7 |
 
-**Agent readiness 32.3** — agent-ready
+**Agent readiness 27.2** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
+| Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
-| Agent Skills | — |
+| Agent Skills | unknown |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
@@ -191,6 +193,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
 
